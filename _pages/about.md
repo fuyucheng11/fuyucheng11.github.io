@@ -33,6 +33,8 @@ My research interest includes but not limited to:
 
 # Publications 
 
+- **Yucheng Fu**, Tianyao Gu, Andrew Krapivin, Rui Zhao, Tingfeng Lan, Hanshen Xiao, Elaine Shi, Tianhao Wang, [O-MoE: Oblivious Mixture-of-Experts in Confidential LLM Inference](https://arxiv.org/abs/2612.25731) (preprint, 2026).
+
 - Elaine Shi, Tianyao Gu, Xuanye Zheng, Yue Yang, Yiping Liu, **Yucheng Fu**, [Multi-Party Distributed Point Functions, Revisited](https://eprint.iacr.org/2026/1970) (TCC'26). (randomized author order)
 
 - **Yucheng Fu**, Tianhao Wang, [Revisiting Continuous Noise Sampling for Multi-Party Differential Privacy](https://arxiv.org/abs/2608.27766) (preprint, 2026).
